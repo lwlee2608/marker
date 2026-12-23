@@ -8,6 +8,12 @@ Supports **macOS** and **Linux**. Windows is not supported.
 
 ## Install
 
+### Homebrew (macOS)
+
+```sh
+brew install --cask lwlee2608/tap/marker
+```
+
 ### Quick install (prebuilt)
 
 Downloads the latest release and installs it — no toolchain needed:
